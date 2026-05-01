@@ -1,0 +1,11 @@
+#include<stdio.h>
+#include<stdlib.h>
+void main()
+{
+    double a,b,mul;
+    printf("enter the value of a and b\n");
+    scanf("%lf %lf",&a,&b);
+
+    mul=a*b;
+    printf("multiplying two floating point numbers=%2lf",mul);
+}
